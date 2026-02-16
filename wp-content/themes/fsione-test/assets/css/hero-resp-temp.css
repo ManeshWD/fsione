@@ -1,0 +1,95 @@
+
+/* ==============================
+   HERO SLIDER RESPONSIVE
+============================== */
+
+/* Tablet */
+@media (max-width: 1024px) {
+	.hero-left {
+		padding: 60px 40px;
+	}
+
+	.hero-title {
+		font-size: 52px;
+	}
+
+	.hero-desc {
+		font-size: 18px;
+	}
+
+	.hero-indicators {
+		bottom: 40px;
+		right: 40px;
+	}
+}
+
+/* Mobile - STACKED LAYOUT */
+@media (max-width: 768px) {
+	.hero-slider {
+		height: auto;
+		min-height: 100vh;
+	}
+
+	/* Stack: Image TOP, Content BOTTOM */
+	.hero-slide {
+		flex-direction: column;
+	}
+
+	.hero-right {
+		order: 1;
+		flex: 0 0 auto;
+		min-height: 50vh;
+	}
+
+	.hero-left {
+		order: 2;
+		flex: 0 0 auto;
+		padding: 40px 24px;
+	}
+
+	/* Reduced animation distances */
+	.hero-eyebrow,
+	.hero-title,
+	.hero-desc,
+	.hero-btn {
+		transform: translateX(-30px);
+	}
+
+	.hero-eyebrow {
+		font-size: 14px;
+		margin-bottom: 16px;
+	}
+
+	.hero-title {
+		font-size: 40px;
+		margin-bottom: 24px;
+	}
+
+	.hero-desc {
+		font-size: 17px;
+		margin-bottom: 32px;
+	}
+
+	.hero-btn {
+		width: 100%;
+		padding: 16px 32px;
+	}
+
+	/* Center indicators */
+	.hero-indicators {
+		bottom: 24px;
+		left: 50%;
+		transform: translateX(-50%);
+		right: auto;
+		gap: 8px;
+	}
+
+	.hero-dot {
+		width: 10px;
+		height: 10px;
+	}
+
+	.hero-dot.active {
+		width: 24px;
+	}
+}
